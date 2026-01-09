@@ -22,7 +22,7 @@ btnOpen = { x = 12, y = 10, w = 120, h = 28 }
 fs = nil
 
 -- Target folder path - change this to any folder path you want to browse
-targetFolderPath = "C:\\Users\\lenea\\Downloads"
+targetFolderPath = "PATH_HERE"
 
 -- Files array
 files = {}
